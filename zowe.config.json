@@ -1,0 +1,21 @@
+{
+    "$schema": "./zowe.schema.json",
+    "profiles": {
+        "zxplore": {
+            "type": "zosmf",
+            "properties": {
+                "host": "204.90.115.200",
+                "port": 10443,
+                "user": "Z80365",
+                "password": "RJR38FPV",
+                "rejectUnauthorized": false,
+                "account": "FB3",
+                "logonProcedure": "IZUFPROC"
+            }
+        }
+    },
+    "defaults": {
+        "zosmf": "zxplore",
+        "tso": "zxplore"
+    }
+}
